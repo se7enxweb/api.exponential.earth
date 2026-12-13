@@ -20,6 +20,9 @@ sets from the Exponential CMS source repositories.
 Download archives (`.tar.gz` and `.zip`) are generated automatically and served
 from `/trunk/`.
 
+Also: [`/call-in-api/`](https://api.exponential.earth/call-in-api/), the install and upgrade call-in API of
+install.exponential.earth (`POST /api/v1/telemetry`, its schema and its public aggregates).
+
 ---
 
 ## Repository layout
